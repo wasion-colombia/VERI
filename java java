@@ -1,0 +1,21 @@
+static String url="jdbc:mysql://localhost:3306/mini_agenda";
+    static String user="root";
+   static String pass="tu_contraseña";
+    
+    public static Connection conectar()
+    {
+       Connection con=null;
+       try
+       {
+       con=DriverManager.getConnection(url,user,pass);
+           System.out.println("Conexión exitosa");
+       }catch(SQLException e)
+       {
+        e.printStackTrace();
+       }
+       
+       return con;
+               
+    }
+    
+}
